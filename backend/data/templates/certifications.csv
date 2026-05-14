@@ -1,0 +1,14 @@
+code,name,qualifiers
+AZ-900,Azure Fundamentals,
+AI-900,AI Fundamentals,Apps|Infrastructure|Data|CAI
+DP-900,Data Fundamentals,
+AZ-104,Azure Administrator,Infrastructure
+AZ-204,Azure Developer,Apps
+DP-203,Data Engineer,Data
+AI-102,AI Engineer,Apps|Infrastructure|Data|CAI
+AZ-305,Azure Solutions Architect,Infrastructure
+AZ-400,DevOps Engineer,Apps|Infrastructure
+DP-100,Data Scientist,Data|CAI
+SC-300,Identity and Access Administrator,Infrastructure
+PL-300,Power BI Data Analyst,Data
+AZ-500,Azure Security Engineer,Infrastructure

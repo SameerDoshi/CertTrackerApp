@@ -1,0 +1,16 @@
+node_modules
+*.db
+*.db-shm
+*.db-wal
+.env
+.DS_Store
+
+# CSV data files (contain PII - M2/M1/CSA names and completion status)
+data/templates/*.csv
+data/*.csv
+
+# Allow only the certifications catalog (no PII)
+!data/templates/certifications.csv
+
+# Allow README files in data folders
+!data/**/README.md
